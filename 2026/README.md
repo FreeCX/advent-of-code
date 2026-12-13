@@ -8,3 +8,6 @@
 
 ## Day 3: Foggy Forest
 [Link](https://adventofcode.com/2026/day/3) --- [Data](./data/day03.txt) --- [Code](./code/day03.zig)
+
+## Day 4: Perilous Pier
+[Link](https://adventofcode.com/2026/day/4) --- [Data](./data/day04.txt) --- [Code](./code/day04.zig)
