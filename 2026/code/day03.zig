@@ -52,7 +52,7 @@ const Data = struct {
         return self.map[index] == .tree;
     }
 
-    fn partOne(self: Data) u64 {
+    pub fn partOne(self: Data) u64 {
         var result: u64 = 0;
 
         for (0..self.height - 1) |y| {
@@ -78,7 +78,7 @@ const Data = struct {
         return result;
     }
 
-    fn partTwo(self: Data) u64 {
+    pub fn partTwo(self: Data) u64 {
         var result: u64 = 0;
 
         for (0..self.height - 1) |fy| {

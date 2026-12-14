@@ -102,7 +102,7 @@ const Data = struct {
         return barcode.len;
     }
 
-    fn partOne(self: Data) u64 {
+    pub fn partOne(self: Data) u64 {
         var result: u64 = 0;
         for (self.barcodes.items) |barcode| {
             result += calculateOne(barcode);
@@ -110,7 +110,7 @@ const Data = struct {
         return result;
     }
 
-    fn partTwo(self: Data) u64 {
+    pub fn partTwo(self: Data) u64 {
         return calculateOne(self.oneline.items);
     }
 

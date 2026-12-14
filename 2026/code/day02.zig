@@ -14,7 +14,7 @@ fn calcDistance(curr: usize, new: usize) usize {
     return if (new > curr) new - curr else new + waypoints_order.len - curr;
 }
 
-fn partOne(program: []const u8) u64 {
+pub fn partOne(program: []const u8) u64 {
     var distance: u64 = 0;
     var position: usize = 0;
     for (program) |waypoint| {
@@ -25,7 +25,7 @@ fn partOne(program: []const u8) u64 {
     return distance;
 }
 
-fn partTwo(program: []const u8) u64 {
+pub fn partTwo(program: []const u8) u64 {
     // частоты каждого waypoint
     var map: [6]u9 = @splat(0);
     for (program) |waypoint| {

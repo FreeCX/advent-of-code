@@ -70,7 +70,7 @@ const Data = struct {
         return Data{ .map = map };
     }
 
-    fn partOne(self: Data) u64 {
+    pub fn partOne(self: Data) u64 {
         var stat: CondN(Pair, 3, top) = .init(Pair{ .index = 0, .count = std.math.minInt(u8) });
         for (self.map, 0..) |count, index| {
             if (count > 0) {
@@ -80,7 +80,7 @@ const Data = struct {
         return @intCast(stat.items[0].index * stat.items[1].index * stat.items[2].index);
     }
 
-    fn partTwo(self: Data) u64 {
+    pub fn partTwo(self: Data) u64 {
         var stat: CondN(Pair, 3, least) = .init(Pair{ .index = 0, .count = std.math.maxInt(u8) });
         for (self.map, 0..) |count, index| {
             if (count > 0) {
