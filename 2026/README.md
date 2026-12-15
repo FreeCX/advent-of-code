@@ -11,3 +11,6 @@
 
 ## Day 4: Perilous Pier
 [Link](https://adventofcode.com/2026/day/4) --- [Data](./data/day04.txt) --- [Code](./code/day04.zig)
+
+## Day 5: Rhythmic Factory
+[Link](https://adventofcode.com/2026/day/5) --- [Data](./data/day05.txt) --- [Code](./code/day05.zig)
